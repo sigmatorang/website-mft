@@ -1,0 +1,795 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Artikel, opini, analisis hukum dan perkembangan hukum Indonesia dari Muhammad Fadly Thaib & Partners.">
+
+    <title>Legal Insights | MFT & Partners</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #292929;
+            background: #fff;
+            line-height: 1.7;
+        }
+
+        /* NAVBAR */
+
+        header {
+            background: #171717;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 19px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #c9a96e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+            transition: .3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #c9a96e;
+        }
+
+        /* HERO */
+
+        .hero {
+            background: #202020;
+            color: white;
+            text-align: center;
+            padding: 85px 8%;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 span {
+            color: #c9a96e;
+        }
+
+        .hero p {
+            color: #ccc;
+        }
+
+        /* INTRO */
+
+        .intro {
+            max-width: 850px;
+            margin: auto;
+            padding: 60px 25px 40px;
+            text-align: center;
+        }
+
+        .intro h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            color: #666;
+        }
+
+        /* SEARCH */
+
+        .search-section {
+            padding: 20px 8% 40px;
+            text-align: center;
+        }
+
+        .search-box {
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .search-box input:focus {
+            border-color: #c9a96e;
+        }
+
+        /* FILTER */
+
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 25px;
+        }
+
+        .filter-buttons button {
+            padding: 9px 18px;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+            font-size: 13px;
+            transition: .3s;
+        }
+
+        .filter-buttons button:hover,
+        .filter-buttons button.active {
+            background: #171717;
+            color: white;
+            border-color: #171717;
+        }
+
+        /* ARTICLES */
+
+        .articles {
+            background: #f7f7f7;
+            padding: 55px 8% 85px;
+        }
+
+        .article-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .article-card {
+            background: white;
+            border: 1px solid #eee;
+            transition: .3s;
+        }
+
+        .article-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,.06);
+        }
+
+        .article-image {
+            height: 180px;
+            background: #252525;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #c9a96e;
+            font-size: 36px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .article-content {
+            padding: 25px;
+        }
+
+        .category {
+            color: #b18d52;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .article-content h3 {
+            font-size: 18px;
+            margin: 12px 0;
+            line-height: 1.5;
+        }
+
+        .article-content p {
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .article-meta {
+            color: #999;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+        .read-more {
+            color: #b18d52;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .read-more:hover {
+            color: #171717;
+        }
+
+        .no-result {
+            display: none;
+            text-align: center;
+            color: #777;
+            padding: 35px;
+        }
+
+        /* CTA */
+
+        .cta {
+            background: #171717;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .cta h2 {
+            color: #c9a96e;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #ccc;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #c9a96e;
+            color: #171717;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background: white;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #101010;
+            color: #aaa;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 900px) {
+
+            .article-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        @media(max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .article-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header>
+
+        <div class="logo">
+            MFT <span>& PARTNERS</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="profil.html">Profil</a>
+            <a href="bidang-hukum.html">Bidang Hukum</a>
+            <a href="tim.html">Tim</a>
+            <a href="artikel.html" class="active">Artikel</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <h1>Legal <span>Insights</span></h1>
+
+        <p>
+            Artikel, Analisis, dan Perkembangan Hukum
+        </p>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro">
+
+        <h2>Wawasan Hukum</h2>
+
+        <p>
+            Pusat informasi dan publikasi hukum yang menyajikan
+            kajian, analisis peraturan perundang-undangan,
+            putusan pengadilan, serta perkembangan hukum
+            dalam perspektif akademis dan praktis.
+        </p>
+
+    </section>
+
+
+    <!-- SEARCH AND FILTER -->
+
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Cari artikel hukum..."
+                aria-label="Cari artikel hukum">
+
+        </div>
+
+
+        <div class="filter-buttons">
+
+            <button class="active" data-filter="all">
+                Semua
+            </button>
+
+            <button data-filter="pidana">
+                Hukum Pidana
+            </button>
+
+            <button data-filter="perdata">
+                Hukum Perdata
+            </button>
+
+            <button data-filter="bisnis">
+                Hukum Bisnis
+            </button>
+
+            <button data-filter="teknologi">
+                Hukum Teknologi
+            </button>
+
+            <button data-filter="konstitusi">
+                Hukum Tata Negara
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ARTICLE LIST -->
+
+    <section class="articles">
+
+        <div class="article-grid" id="articleGrid">
+
+
+            <!-- ARTICLE 1 -->
+
+            <article class="article-card" data-category="perdata">
+
+                <div class="article-image">
+                    MFT
+                </div>
+
+                <div class="article-content">
+
+                    <div class="category">
+                        Hukum Perdata
+                    </div>
+
+                    <h3>
+                        Perjanjian dalam Perspektif Hukum Perdata Indonesia
+                    </h3>
+
+                    <div class="article-meta">
+                        Kajian Hukum | 5 menit membaca
+                    </div>
+
+                    <p>
+                        Memahami syarat sah perjanjian,
+                        asas kebebasan berkontrak, dan
+                        akibat hukum suatu perjanjian.
+                    </p>
+
+                    <a href="artikel/perjanjian.html"
+                       class="read-more">
+                        Baca Selengkapnya →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ARTICLE 2 -->
+
+            <article class="article-card" data-category="pidana">
+
+                <div class="article-image">
+                    MFT
+                </div>
+
+                <div class="article-content">
+
+                    <div class="category">
+                        Hukum Pidana
+                    </div>
+
+                    <h3>
+                        Asas Praduga Tidak Bersalah dalam Sistem Peradilan Pidana
+                    </h3>
+
+                    <div class="article-meta">
+                        Analisis Hukum | 6 menit membaca
+                    </div>
+
+                    <p>
+                        Menelaah prinsip presumption of innocence
+                        sebagai perlindungan hak seseorang
+                        dalam proses peradilan pidana.
+                    </p>
+
+                    <a href="artikel/praduga-tidak-bersalah.html"
+                       class="read-more">
+                        Baca Selengkapnya →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ARTICLE 3 -->
+
+            <article class="article-card" data-category="bisnis">
+
+                <div class="article-image">
+                    MFT
+                </div>
+
+                <div class="article-content">
+
+                    <div class="category">
+                        Hukum Bisnis
+                    </div>
+
+                    <h3>
+                        Prinsip Kepatuhan Hukum dalam Kegiatan Korporasi
+                    </h3>
+
+                    <div class="article-meta">
+                        Legal Insight | 7 menit membaca
+                    </div>
+
+                    <p>
+                        Pentingnya kepatuhan terhadap regulasi
+                        dalam pengelolaan perusahaan dan
+                        aktivitas bisnis.
+                    </p>
+
+                    <a href="artikel/kepatuhan-korporasi.html"
+                       class="read-more">
+                        Baca Selengkapnya →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ARTICLE 4 -->
+
+            <article class="article-card" data-category="teknologi">
+
+                <div class="article-image">
+                    MFT
+                </div>
+
+                <div class="article-content">
+
+                    <div class="category">
+                        Hukum Teknologi
+                    </div>
+
+                    <h3>
+                        Perlindungan Data Pribadi dalam Era Digital
+                    </h3>
+
+                    <div class="article-meta">
+                        Kajian Hukum | 8 menit membaca
+                    </div>
+
+                    <p>
+                        Mengenal prinsip perlindungan data pribadi
+                        dan tanggung jawab pengendali data
+                        berdasarkan hukum Indonesia.
+                    </p>
+
+                    <a href="artikel/perlindungan-data.html"
+                       class="read-more">
+                        Baca Selengkapnya →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ARTICLE 5 -->
+
+            <article class="article-card" data-category="konstitusi">
+
+                <div class="article-image">
+                    MFT
+                </div>
+
+                <div class="article-content">
+
+                    <div class="category">
+                        Hukum Tata Negara
+                    </div>
+
+                    <h3>
+                        Konstitusi dan Prinsip Negara Hukum
+                    </h3>
+
+                    <div class="article-meta">
+                        Opini Hukum | 6 menit membaca
+                    </div>
+
+                    <p>
+                        Memahami hubungan konstitusi,
+                        pembatasan kekuasaan, dan
+                        perlindungan hak warga negara.
+                    </p>
+
+                    <a href="artikel/negara-hukum.html"
+                       class="read-more">
+                        Baca Selengkapnya →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ARTICLE 6 -->
+
+            <article class="article-card" data-category="perdata">
+
+                <div class="article-image">
+                    MFT
+                </div>
+
+                <div class="article-content">
+
+                    <div class="category">
+                        Hukum Perdata
+                    </div>
+
+                    <h3>
+                        Wanprestasi dan Perbuatan Melawan Hukum
+                    </h3>
+
+                    <div class="article-meta">
+                        Analisis Hukum | 7 menit membaca
+                    </div>
+
+                    <p>
+                        Mengidentifikasi perbedaan dasar hukum,
+                        unsur, dan akibat hukum wanprestasi
+                        serta perbuatan melawan hukum.
+                    </p>
+
+                    <a href="artikel/wanprestasi-pmh.html"
+                       class="read-more">
+                        Baca Selengkapnya →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <div class="no-result" id="noResult">
+
+            Artikel tidak ditemukan.
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <h2>Knowledge. Integrity. Justice.</h2>
+
+        <p>
+            Membangun pemahaman hukum melalui kajian
+            dan publikasi yang berkualitas.
+        </p>
+
+        <a href="kontak.html" class="button">
+            Hubungi Kami
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        &copy; <span id="year"></span>
+        Muhammad Fadly Thaib & Partners.
+        All Rights Reserved.
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Tahun otomatis
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+        // Pencarian dan filter artikel
+
+        const searchInput =
+            document.getElementById("searchInput");
+
+        const articles =
+            document.querySelectorAll(".article-card");
+
+        const filterButtons =
+            document.querySelectorAll(".filter-buttons button");
+
+        const noResult =
+            document.getElementById("noResult");
+
+        let activeCategory = "all";
+
+
+        function filterArticles() {
+
+            const keyword =
+                searchInput.value.toLowerCase();
+
+            let visibleCount = 0;
+
+            articles.forEach(article => {
+
+                const category =
+                    article.dataset.category;
+
+                const content =
+                    article.textContent.toLowerCase();
+
+                const matchesCategory =
+                    activeCategory === "all" ||
+                    category === activeCategory;
+
+                const matchesSearch =
+                    content.includes(keyword);
+
+                if (matchesCategory && matchesSearch) {
+
+                    article.style.display = "block";
+
+                    visibleCount++;
+
+                } else {
+
+                    article.style.display = "none";
+
+                }
+
+            });
+
+            noResult.style.display =
+                visibleCount === 0 ? "block" : "none";
+
+        }
+
+
+        searchInput.addEventListener(
+            "input",
+            filterArticles
+        );
+
+
+        filterButtons.forEach(button => {
+
+            button.addEventListener("click", function() {
+
+                filterButtons.forEach(btn =>
+                    btn.classList.remove("active")
+                );
+
+                this.classList.add("active");
+
+                activeCategory = this.dataset.filter;
+
+                filterArticles();
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
+```

@@ -1,0 +1,411 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Profil tim Muhammad Fadly Thaib & Partners">
+
+    <title>Our Team | MFT & Partners</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #292929;
+            line-height: 1.7;
+            background: #fff;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #171717;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 19px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #c9a96e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+            transition: .3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #c9a96e;
+        }
+
+        /* HERO */
+        .hero {
+            background: #202020;
+            color: white;
+            text-align: center;
+            padding: 85px 8%;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 span {
+            color: #c9a96e;
+        }
+
+        .hero p {
+            color: #ccc;
+        }
+
+        /* INTRODUCTION */
+        .intro {
+            max-width: 850px;
+            margin: auto;
+            padding: 65px 25px 45px;
+            text-align: center;
+        }
+
+        .intro h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .intro p {
+            color: #666;
+        }
+
+        /* TEAM */
+        .team {
+            background: #f7f7f7;
+            padding: 60px 8% 85px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .team-card {
+            background: white;
+            border: 1px solid #e8e8e8;
+            text-align: center;
+            padding-bottom: 25px;
+            transition: .3s;
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,.07);
+        }
+
+        .team-card img {
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            background: #ddd;
+        }
+
+        .team-info {
+            padding: 22px 20px 0;
+        }
+
+        .team-info h3 {
+            font-size: 19px;
+            color: #171717;
+            margin-bottom: 5px;
+        }
+
+        .position {
+            color: #b18d52;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .team-info p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        .expertise {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #555;
+            border-top: 1px solid #eee;
+            padding-top: 12px;
+        }
+
+        /* JOIN TEAM */
+        .join {
+            background: #171717;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .join h2 {
+            color: #c9a96e;
+            margin-bottom: 15px;
+        }
+
+        .join p {
+            color: #ccc;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #c9a96e;
+            color: #171717;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 3px;
+        }
+
+        .button:hover {
+            background: white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #101010;
+            color: #aaa;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 900px) {
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .team-card img {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+
+        <div class="logo">
+            MFT <span>& PARTNERS</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="profil.html">Profil</a>
+            <a href="bidang-hukum.html">Bidang Hukum</a>
+            <a href="tim.html" class="active">Tim</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <h1>Our <span>Team</span></h1>
+
+        <p>
+            Professional Legal Team
+            — Muhammad Fadly Thaib & Partners
+        </p>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+
+        <h2>Tim Profesional Kami</h2>
+
+        <p>
+            Sumber daya manusia merupakan bagian penting
+            dalam memberikan layanan hukum yang profesional.
+            Kami mengedepankan integritas, kompetensi,
+            ketelitian, dan tanggung jawab dalam setiap
+            pekerjaan hukum.
+        </p>
+
+    </section>
+
+    <!-- TEAM MEMBERS -->
+    <section class="team">
+
+        <div class="team-grid">
+
+            <!-- MEMBER 1 -->
+            <div class="team-card">
+
+                <img src="images/advokat-1.jpg"
+                     alt="Foto Managing Partner">
+
+                <div class="team-info">
+
+                    <h3>Nama Managing Partner</h3>
+
+                    <div class="position">
+                        MANAGING PARTNER
+                    </div>
+
+                    <p>
+                        Profil singkat mengenai pendidikan,
+                        pengalaman profesional, dan perjalanan
+                        karier di bidang hukum.
+                    </p>
+
+                    <div class="expertise">
+                        Bidang Keahlian: Hukum Pidana,
+                        Perdata, dan Bisnis.
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- MEMBER 2 -->
+            <div class="team-card">
+
+                <img src="images/advokat-2.jpg"
+                     alt="Foto Partner">
+
+                <div class="team-info">
+
+                    <h3>Nama Partner</h3>
+
+                    <div class="position">
+                        PARTNER
+                    </div>
+
+                    <p>
+                        Profil pendidikan dan pengalaman
+                        profesional anggota partner firma.
+                    </p>
+
+                    <div class="expertise">
+                        Bidang Keahlian: Hukum Perdata
+                        dan Pertanahan.
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- MEMBER 3 -->
+            <div class="team-card">
+
+                <img src="images/advokat-3.jpg"
+                     alt="Foto Associate">
+
+                <div class="team-info">
+
+                    <h3>Nama Associate</h3>
+
+                    <div class="position">
+                        ASSOCIATE
+                    </div>
+
+                    <p>
+                        Profil singkat mengenai pendidikan,
+                        pengalaman, dan kompetensi profesional.
+                    </p>
+
+                    <div class="expertise">
+                        Bidang Keahlian: Hukum Bisnis
+                        dan Ketenagakerjaan.
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- JOIN -->
+    <section class="join">
+
+        <h2>Professionalism & Integrity</h2>
+
+        <p>
+            Membangun kepercayaan melalui kompetensi,
+            integritas, dan tanggung jawab profesional.
+        </p>
+
+        <a href="kontak.html" class="button">
+            Hubungi Kami
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        &copy; <span id="year"></span>
+        Muhammad Fadly Thaib & Partners.
+        All Rights Reserved.
+
+    </footer>
+
+    <script>
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
+```

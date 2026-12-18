@@ -1,0 +1,396 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Bidang praktik hukum Muhammad Fadly Thaib & Partners">
+
+    <title>Bidang Hukum | MFT & Partners</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #252525;
+            line-height: 1.7;
+            background: #fff;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #171717;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 19px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #c9a96e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 14px;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #c9a96e;
+        }
+
+        /* HERO */
+        .hero {
+            background: #202020;
+            color: white;
+            text-align: center;
+            padding: 85px 8%;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 span {
+            color: #c9a96e;
+        }
+
+        .hero p {
+            color: #ccc;
+        }
+
+        /* INTRO */
+        .intro {
+            max-width: 850px;
+            margin: auto;
+            padding: 65px 25px 35px;
+            text-align: center;
+        }
+
+        .intro h2 {
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        .intro p {
+            color: #666;
+        }
+
+        /* PRACTICE AREAS */
+        .practice {
+            padding: 45px 8% 85px;
+            background: #f7f7f7;
+        }
+
+        .practice-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 25px;
+            border: 1px solid #e8e8e8;
+            border-bottom: 3px solid transparent;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-bottom-color: #c9a96e;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+        }
+
+        .number {
+            color: #c9a96e;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: #171717;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        /* CTA */
+        .cta {
+            background: #171717;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .cta h2 {
+            color: #c9a96e;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #ccc;
+            margin-bottom: 25px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #c9a96e;
+            color: #171717;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 3px;
+        }
+
+        .button:hover {
+            background: white;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #101010;
+            color: #aaa;
+            text-align: center;
+            padding: 25px;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 900px) {
+            .practice-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .practice-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+
+        <div class="logo">
+            MFT <span>& PARTNERS</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="profil.html">Profil</a>
+            <a href="bidang-hukum.html" class="active">Bidang Hukum</a>
+            <a href="tim.html">Tim</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <h1>Bidang <span>Hukum</span></h1>
+
+        <p>
+            Practice Areas — Muhammad Fadly Thaib & Partners
+        </p>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro">
+
+        <h2>Ruang Lingkup Layanan Hukum</h2>
+
+        <p>
+            Muhammad Fadly Thaib & Partners menyediakan ruang lingkup
+            layanan konsultasi dan pendampingan hukum dalam berbagai
+            bidang hukum. Setiap persoalan dianalisis berdasarkan
+            fakta, alat bukti, peraturan perundang-undangan, serta
+            karakteristik permasalahan yang dihadapi.
+        </p>
+
+    </section>
+
+    <!-- PRACTICE AREAS -->
+    <section class="practice">
+
+        <div class="practice-grid">
+
+            <div class="card">
+                <div class="number">01 / CRIMINAL LAW</div>
+                <h3>Hukum Pidana</h3>
+                <p>
+                    Konsultasi dan pendampingan hukum terkait
+                    tindak pidana, proses peradilan pidana,
+                    serta perlindungan hak hukum para pihak.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">02 / CIVIL LAW</div>
+                <h3>Hukum Perdata</h3>
+                <p>
+                    Penanganan persoalan perjanjian, perbuatan
+                    melawan hukum, wanprestasi, ganti rugi,
+                    dan penyelesaian sengketa perdata.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">03 / CORPORATE LAW</div>
+                <h3>Hukum Bisnis dan Korporasi</h3>
+                <p>
+                    Konsultasi hukum perusahaan, kontrak bisnis,
+                    transaksi komersial, dan kepatuhan terhadap
+                    ketentuan hukum perusahaan.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">04 / FAMILY LAW</div>
+                <h3>Hukum Keluarga dan Perkawinan</h3>
+                <p>
+                    Permasalahan perkawinan, perceraian,
+                    hak asuh anak, harta bersama,
+                    dan persoalan kewarisan.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">05 / PROPERTY LAW</div>
+                <h3>Hukum Pertanahan dan Properti</h3>
+                <p>
+                    Konsultasi hak atas tanah, sengketa
+                    kepemilikan, perjanjian pertanahan,
+                    serta permasalahan properti.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">06 / ADMINISTRATIVE LAW</div>
+                <h3>Hukum Tata Usaha Negara</h3>
+                <p>
+                    Pendampingan dalam sengketa tata usaha negara
+                    dan permasalahan keputusan administrasi
+                    pemerintahan sesuai ketentuan hukum.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">07 / LABOR LAW</div>
+                <h3>Hukum Ketenagakerjaan</h3>
+                <p>
+                    Konsultasi hubungan industrial, perjanjian
+                    kerja, perselisihan hubungan kerja,
+                    dan hak-hak ketenagakerjaan.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">08 / MINING LAW</div>
+                <h3>Hukum Pertambangan</h3>
+                <p>
+                    Kajian aspek hukum pertambangan, perizinan,
+                    kewajiban perusahaan, dan kepatuhan
+                    terhadap regulasi sektor pertambangan.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="number">09 / TECHNOLOGY LAW</div>
+                <h3>Hukum Teknologi dan Perlindungan Data</h3>
+                <p>
+                    Konsultasi hukum transaksi elektronik,
+                    perlindungan data pribadi, dan
+                    permasalahan hukum teknologi informasi.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="cta">
+
+        <h2>Butuh Konsultasi Hukum?</h2>
+
+        <p>
+            Setiap persoalan hukum memerlukan pemahaman
+            dan analisis yang tepat.
+        </p>
+
+        <a href="kontak.html" class="button">
+            Hubungi Kami
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        &copy; <span id="year"></span>
+        Muhammad Fadly Thaib & Partners.
+        All Rights Reserved.
+
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
+```

@@ -1,0 +1,367 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profil Muhammad Fadly Thaib & Partners">
+    <title>Profil | Muhammad Fadly Thaib & Partners</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #292929;
+            line-height: 1.7;
+            background: #fff;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #171717;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 19px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #c9a96e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #c9a96e;
+        }
+
+        /* HERO */
+        .hero {
+            background: #202020;
+            color: white;
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #c9a96e;
+        }
+
+        .hero p {
+            color: #ccc;
+            font-size: 16px;
+        }
+
+        /* GENERAL SECTION */
+        section {
+            padding: 75px 8%;
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .title h2 {
+            font-size: 29px;
+            color: #171717;
+        }
+
+        .title div {
+            width: 55px;
+            height: 3px;
+            background: #c9a96e;
+            margin: 12px auto;
+        }
+
+        /* ABOUT */
+        .about {
+            max-width: 900px;
+            margin: auto;
+            text-align: justify;
+            color: #555;
+        }
+
+        .about p {
+            margin-bottom: 18px;
+        }
+
+        /* VISION MISSION */
+        .vision {
+            background: #f5f5f5;
+        }
+
+        .vision-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .vision-card {
+            background: white;
+            padding: 35px;
+            border-left: 4px solid #c9a96e;
+        }
+
+        .vision-card h3 {
+            margin-bottom: 15px;
+            color: #171717;
+        }
+
+        .vision-card p,
+        .vision-card li {
+            color: #666;
+        }
+
+        .vision-card ul {
+            padding-left: 20px;
+        }
+
+        /* VALUES */
+        .values {
+            background: #171717;
+            color: white;
+            text-align: center;
+        }
+
+        .values h2 {
+            color: #c9a96e;
+            margin-bottom: 25px;
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .value-item {
+            padding: 20px;
+            border: 1px solid #444;
+        }
+
+        .value-item h3 {
+            color: #c9a96e;
+            margin-bottom: 10px;
+        }
+
+        .value-item p {
+            color: #ccc;
+            font-size: 14px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #101010;
+            color: #aaa;
+            padding: 25px;
+            text-align: center;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .vision-grid,
+            .value-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">
+            MFT <span>& PARTNERS</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="profil.html">Profil</a>
+            <a href="index.html#services">Bidang Hukum</a>
+            <a href="index.html#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>Tentang <span>Kami</span></h1>
+        <p>Muhammad Fadly Thaib & Partners</p>
+    </div>
+
+    <!-- COMPANY PROFILE -->
+    <section>
+        <div class="title">
+            <h2>Profil Firma</h2>
+            <div></div>
+        </div>
+
+        <div class="about">
+            <p>
+                Muhammad Fadly Thaib & Partners merupakan firma hukum
+                yang berorientasi pada pemberian layanan konsultasi,
+                pendampingan, dan penyelesaian permasalahan hukum
+                secara profesional dan bertanggung jawab.
+            </p>
+
+            <p>
+                Dalam menjalankan layanan hukum, kami mengedepankan
+                integritas, ketelitian analisis, pemahaman terhadap
+                peraturan perundang-undangan, serta pendekatan yang
+                strategis dalam menangani setiap permasalahan hukum.
+            </p>
+
+            <p>
+                Kami memahami bahwa setiap persoalan hukum memiliki
+                karakteristik dan kompleksitas tersendiri. Oleh karena
+                itu, setiap penanganan perkara dilakukan dengan
+                memperhatikan fakta, alat bukti, ketentuan hukum,
+                dan kepentingan hukum klien.
+            </p>
+
+            <p>
+                Komitmen kami adalah memberikan layanan hukum yang
+                berlandaskan profesionalisme, etika, dan kepastian hukum.
+            </p>
+        </div>
+    </section>
+
+    <!-- VISION MISSION -->
+    <section class="vision">
+        <div class="title">
+            <h2>Visi & Misi</h2>
+            <div></div>
+        </div>
+
+        <div class="vision-grid">
+
+            <div class="vision-card">
+                <h3>Visi</h3>
+
+                <p>
+                    Menjadi firma hukum yang profesional,
+                    berintegritas, dan terpercaya dalam memberikan
+                    layanan serta perlindungan hukum berdasarkan
+                    prinsip keadilan dan supremasi hukum.
+                </p>
+            </div>
+
+            <div class="vision-card">
+                <h3>Misi</h3>
+
+                <ul>
+                    <li>Memberikan layanan hukum secara profesional dan bertanggung jawab.</li>
+
+                    <li>Mengedepankan integritas dan etika profesi dalam setiap pekerjaan.</li>
+
+                    <li>Melakukan analisis hukum secara objektif, cermat, dan komprehensif.</li>
+
+                    <li>Melindungi kepentingan hukum klien sesuai ketentuan hukum yang berlaku.</li>
+
+                    <li>Mendukung penegakan hukum dan terciptanya keadilan.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CORE VALUES -->
+    <section class="values">
+        <h2>Our Core Values</h2>
+
+        <div class="value-grid">
+
+            <div class="value-item">
+                <h3>Integrity</h3>
+                <p>
+                    Menjunjung tinggi kejujuran, etika,
+                    dan tanggung jawab profesional.
+                </p>
+            </div>
+
+            <div class="value-item">
+                <h3>Justice</h3>
+                <p>
+                    Mengedepankan prinsip keadilan,
+                    kepastian, dan perlindungan hukum.
+                </p>
+            </div>
+
+            <div class="value-item">
+                <h3>Excellence</h3>
+                <p>
+                    Memberikan layanan hukum dengan
+                    standar kualitas dan profesionalisme.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; <span id="year"></span>
+        Muhammad Fadly Thaib & Partners.
+        All Rights Reserved.
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
+```
